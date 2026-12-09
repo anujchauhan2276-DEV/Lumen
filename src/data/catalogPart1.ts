@@ -1,5 +1,5 @@
 import { ArtworkVariant, Product, ProductCategoryId, ProductReview } from '../types/store';
-import { PRODUCT_PHOTO_MAP } from './productPhotos';
+import { getProductGallery, PRODUCT_PHOTO_MAP } from './productPhotos';
 
 export interface CompactItemSeed {
   id: string;
@@ -57,6 +57,7 @@ export function buildProducts(
       trending: item.trending,
       note: item.note,
       image: item.image ?? PRODUCT_PHOTO_MAP[item.id],
+      gallery: getProductGallery(category, item.id, idx),
       artworkId: item.artworkId,
       accentTone: item.accentTone,
       shortDescription: item.shortDescription,

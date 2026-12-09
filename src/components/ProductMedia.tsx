@@ -6,11 +6,13 @@ import { ProductArtwork } from './ProductArtwork';
 interface ProductMediaProps {
   product: Product;
   className?: string;
+  eager?: boolean;
 }
 
 export const ProductMedia: React.FC<ProductMediaProps> = ({
   product,
   className = '',
+  eager = false,
 }) => {
   const [imgError, setImgError] = useState(false);
 
@@ -24,6 +26,9 @@ export const ProductMedia: React.FC<ProductMediaProps> = ({
         src={product.image}
         alt={product.name}
         referrerPolicy="no-referrer"
+        loading={eager ? 'eager' : 'lazy'}
+        decoding="async"
+        fetchPriority={eager ? 'high' : 'auto'}
         onError={() => setImgError(true)}
         className={`w-full h-full object-cover ${className}`}
       />

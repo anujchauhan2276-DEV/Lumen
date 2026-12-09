@@ -42,7 +42,7 @@ export const ScrollDownHint: React.FC<ScrollDownHintProps> = ({
       type="button"
       onClick={handleClick}
       aria-label="Scroll down to explore items"
-      className="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 inline-flex flex-col items-center gap-1 px-3 py-1.5 rounded-full bg-[#0E1A2B]/80 border border-[#D4B06A]/60 text-[#F6EBD4] hover:bg-[#0E1A2B] transition-opacity duration-300 shadow-md focus-visible:outline-2 focus-visible:outline-white"
+      className="hidden md:inline-flex absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex-col items-center gap-1 px-3 py-1.5 rounded-full bg-[#0E1A2B]/80 border border-[#D4B06A]/60 text-[#F6EBD4] hover:bg-[#0E1A2B] transition-opacity duration-300 shadow-md focus-visible:outline-2 focus-visible:outline-white"
     >
       <span className="text-[10px] font-medium tracking-wider uppercase">
         Scroll

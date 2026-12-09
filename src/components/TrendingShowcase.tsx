@@ -64,7 +64,7 @@ const TrendingDepartmentRow: React.FC<TrendingDepartmentRowProps> = ({
         </p>
       </div>
 
-      <div className="flex items-center gap-4 shrink-0">
+      <div className="flex flex-wrap items-center justify-between gap-2.5 sm:gap-4 min-w-0">
         <div
           className={`inline-flex items-center gap-2 rounded-lg px-2 py-1 border ${
             darkMode
@@ -128,7 +128,7 @@ const TrendingDepartmentRow: React.FC<TrendingDepartmentRowProps> = ({
       <div className="space-y-6">
         {headerControls(false)}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-          <article className="lg:col-span-6 bg-white border border-[#E5DEC9] rounded-xl overflow-hidden flex flex-col justify-between group hover:border-[#B68D40] transition-colors">
+          <article className="lg:col-span-6 bg-white border border-[#E5DEC9] rounded-xl overflow-hidden flex flex-col justify-between group hover:border-[#B68D40] transition-colors min-w-0">
             <button
               type="button"
               onClick={() => onSelectProduct(lead.id)}
@@ -139,26 +139,26 @@ const TrendingDepartmentRow: React.FC<TrendingDepartmentRowProps> = ({
                 className="transition-transform duration-300 group-hover:scale-[1.02]"
               />
             </button>
-            <div className="p-6 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-              <div>
-                <p className="text-xs font-medium text-[#7A5A1E]">
+            <div className="p-4 sm:p-6 flex flex-col sm:flex-row sm:items-end justify-between gap-3 sm:gap-4 min-w-0">
+              <div className="min-w-0">
+                <p className="text-xs font-medium text-[#7A5A1E] truncate">
                   {lead.brand} · {lead.subcategory}
                 </p>
                 <button
                   type="button"
                   onClick={() => onSelectProduct(lead.id)}
-                  className="text-left block mt-1"
+                  className="text-left block mt-1 w-full"
                 >
-                  <h4 className="font-display text-2xl font-semibold text-[#0E1A2B] group-hover:text-[#7A5A1E]">
+                  <h4 className="font-display text-xl sm:text-2xl font-semibold text-[#0E1A2B] group-hover:text-[#7A5A1E] line-clamp-2">
                     {lead.name}
                   </h4>
                 </button>
-                <p className="mt-1.5 text-sm text-[#5A554C] line-clamp-2">
+                <p className="mt-1 text-xs sm:text-sm text-[#5A554C] line-clamp-2">
                   {lead.shortDescription}
                 </p>
               </div>
               <div className="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
-                <span className="text-lg font-semibold text-[#0E1A2B] tabular-nums">
+                <span className="text-base sm:text-lg font-semibold text-[#0E1A2B] tabular-nums">
                   ${lead.price.toFixed(2)}
                 </span>
                 <button
@@ -173,23 +173,23 @@ const TrendingDepartmentRow: React.FC<TrendingDepartmentRowProps> = ({
             </div>
           </article>
 
-          <div className="lg:col-span-6 grid grid-rows-2 gap-6">
+          <div className="lg:col-span-6 grid grid-rows-2 gap-4 sm:gap-6 min-w-0">
             {[second, third].map((item) => (
               <article
                 key={item.id}
-                className="bg-white border border-[#E5DEC9] rounded-xl overflow-hidden grid grid-cols-12 group hover:border-[#B68D40] transition-colors"
+                className="bg-white border border-[#E5DEC9] rounded-xl overflow-hidden grid grid-cols-12 group hover:border-[#B68D40] transition-colors min-w-0"
               >
                 <button
                   type="button"
                   onClick={() => onSelectProduct(item.id)}
-                  className="col-span-5 bg-[#EFECE6] overflow-hidden"
+                  className="col-span-5 bg-[#EFECE6] overflow-hidden min-w-0"
                 >
                   <ProductMedia
                     product={item}
                     className="transition-transform duration-300 group-hover:scale-[1.03]"
                   />
                 </button>
-                <div className="col-span-7 p-5 flex flex-col justify-between gap-3">
+                <div className="col-span-7 min-w-0 p-3.5 sm:p-5 flex flex-col justify-between gap-2.5 sm:gap-3">
                   <div>
                     <div className="flex items-center justify-between gap-2 text-xs text-[#6B6458]">
                       <span className="truncate">
@@ -238,9 +238,9 @@ const TrendingDepartmentRow: React.FC<TrendingDepartmentRowProps> = ({
   // Variant 2: Royal Midnight Navy Framed Shelf
   if (layoutVariant === 2) {
     return (
-      <div className="bg-[#0E1A2B] border border-[#D4B06A]/45 rounded-2xl p-6 sm:p-8 space-y-6">
+      <div className="bg-[#0E1A2B] border border-[#D4B06A]/45 rounded-2xl p-4 sm:p-8 space-y-5 sm:space-y-6">
         {headerControls(true)}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-8">
           {visibleItems.map((product) => (
             <ProductCard
               key={product.id}
@@ -340,7 +340,7 @@ export const TrendingShowcase: React.FC<TrendingShowcaseProps> = ({
   return (
     <section
       aria-label="Trending products across all departments"
-      className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-16 space-y-16"
+      className="max-w-[1380px] mx-auto px-3 sm:px-6 lg:px-8 pt-2 sm:pt-4 pb-12 sm:pb-16 space-y-10 sm:space-y-16"
     >
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-[#B68D40]/40">
         <div>

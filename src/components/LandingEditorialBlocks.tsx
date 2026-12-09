@@ -19,7 +19,7 @@ export const CuratedHousesStrip: React.FC = () => {
     <section
       id="lumen-landing-content"
       aria-label="Partner houses"
-      className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 pb-8"
+      className="max-w-[1380px] mx-auto px-3 sm:px-6 lg:px-8 pb-5 sm:pb-8"
     >
       <div className="relative bg-white border border-[#E5DEC9] rounded-xl py-4 overflow-hidden">
         <div
@@ -80,46 +80,46 @@ const VERTICAL_STORIES: {
   {
     id: 'story-pantry',
     headline: 'Top 20+ Estate Pantry Picks',
-    subline: 'Single-origin coffee & olive oils',
+    subline: 'Darjeeling tea, saffron & olive oils',
     category: 'groceries',
-    image: '/src/assets/images/product_groceries_pantry_1796785324213.jpg',
-    alt: 'Single-origin coffee tin, Sicilian olive oil bottle, and raw honey jar',
+    image: '/src/assets/images/editorial/story_pantry_tea.jpg',
+    alt: 'Darjeeling tea tin, smoked Spanish paprika crock, and vanilla beans',
     scrimClass: 'from-[#0E1A2B]/90 via-[#0E1A2B]/35 to-transparent',
   },
   {
     id: 'story-home',
-    headline: 'Royal Crystal & Oak Icons',
-    subline: 'Decanters, stoneware & lighting',
+    headline: 'Royal Lighting & Belgian Linen',
+    subline: 'Alabaster sconces, throws & brass',
     category: 'home-kitchen',
-    image: '/src/assets/images/product_home_crystal_lamp_1796787552157.jpg',
-    alt: 'Fluted crystal carafe, stoneware bowls, and oak linen lamp',
+    image: '/src/assets/images/editorial/story_home_sconce.jpg',
+    alt: 'Fluted Spanish alabaster wall sconce over draped baby alpaca throw',
     scrimClass: 'from-[#3B1822]/90 via-[#3B1822]/35 to-transparent',
   },
   {
     id: 'story-tech',
     headline: 'Acoustic & Desk Hardware',
-    subline: 'Keyboards, optics & audio',
+    subline: 'Thunderbolt hubs, optics & audio',
     category: 'tech',
-    image: '/src/assets/images/product_tech_keyboard_camera_1796787549778.jpg',
-    alt: 'Mechanical keyboard, matte black camera, and laptop folio',
+    image: '/src/assets/images/editorial/story_tech_hub.jpg',
+    alt: 'Anodized Thunderbolt 4 workstation hub beside precision prime lens',
     scrimClass: 'from-[#102436]/90 via-[#102436]/35 to-transparent',
   },
   {
     id: 'story-dairy',
-    headline: 'Fresh Levain & Normandy Dairy',
-    subline: 'Cave-aged Brie & sea-salt butter',
+    headline: 'Aged Parmigiano & Normandy Dairy',
+    subline: '24-month wedges & clotted cream',
     category: 'dairy-bakery',
-    image: '/src/assets/images/product_dairy_cheese_butter_1796787550233.jpg',
-    alt: 'Aged cheese wedges, butter crock, and whole pasture milk bottle',
+    image: '/src/assets/images/editorial/story_dairy_parm.jpg',
+    alt: 'Aged Parmigiano Reggiano wheel wedge beside Comté on black slate',
     scrimClass: 'from-[#422D14]/90 via-[#422D14]/35 to-transparent',
   },
   {
     id: 'story-fashion',
-    headline: 'Sovereign Tailoring & Watches',
-    subline: 'Swiss timepieces & camel coats',
+    headline: 'Sovereign Tailoring & Knitwear',
+    subline: 'Silk polos, blazers & bridle belts',
     category: 'fashion',
-    image: '/src/assets/images/product_fashion_watch_coat_1796787551112.jpg',
-    alt: 'Champagne dress watch, wool coat, and leather loafer',
+    image: '/src/assets/images/editorial/story_fash_polo.jpg',
+    alt: 'Midnight silk-knit polo beside tortoiseshell browline eyewear',
     scrimClass: 'from-[#0E1A2B]/90 via-[#0E1A2B]/35 to-transparent',
   },
   {
@@ -127,8 +127,8 @@ const VERTICAL_STORIES: {
     headline: 'Peak Orchard & Mission Figs',
     subline: 'Blood oranges & vine tomatoes',
     category: 'vegetables-fruits',
-    image: '/src/assets/images/product_produce_citrus_figs_1796787550709.jpg',
-    alt: 'Etna blood oranges, Black Mission figs, and heirloom tomatoes',
+    image: '/src/assets/images/editorial/story_vf_figs.jpg',
+    alt: 'Freshly halved Black Mission figs with ruby flesh on stone',
     scrimClass: 'from-[#163829]/90 via-[#163829]/35 to-transparent',
   },
   {
@@ -136,17 +136,17 @@ const VERTICAL_STORIES: {
     headline: 'Cellar Dark Chocolate & Nuts',
     subline: 'Pistachio bark & truffle almonds',
     category: 'snacks-food',
-    image: '/src/assets/images/product_snacks_chocolate_nuts_1796787550746.jpg',
-    alt: 'Pistachio dark chocolate bark, spiced Marcona almonds, and crisps',
+    image: '/src/assets/images/editorial/story_snk_bark.jpg',
+    alt: '72% dark chocolate bark studded with Sicilian pistachios',
     scrimClass: 'from-[#4A1C24]/90 via-[#4A1C24]/35 to-transparent',
   },
   {
     id: 'story-beauty',
-    headline: 'Botanical Serums & Parfums',
-    subline: 'Rosehip oils & Grasse extraits',
+    headline: 'Botanical Apothecary & Spa',
+    subline: 'Hinoki washes & vitamin C drops',
     category: 'beauty',
-    image: '/src/assets/images/product_beauty_serum_1796785324992.jpg',
-    alt: 'Amber dropper serum bottle in warm botanical light',
+    image: '/src/assets/images/editorial/story_beau_hinoki.jpg',
+    alt: 'Hinoki cypress wash and botanical vitamin C serum in warm spa light',
     scrimClass: 'from-[#2A2018]/90 via-[#2A2018]/35 to-transparent',
   },
 ];
@@ -167,9 +167,9 @@ export const VerticalStoryCarousel: React.FC<VerticalStoryCarouselProps> = ({
   return (
     <section
       aria-label="Featured department stories"
-      className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 pb-10"
+      className="max-w-[1380px] mx-auto px-3 sm:px-6 lg:px-8 pb-8 sm:pb-10"
     >
-      <div className="relative group">
+      <div className="relative group max-w-full overflow-hidden">
         <button
           type="button"
           onClick={() => scrollByAmount(-1)}
@@ -181,19 +181,21 @@ export const VerticalStoryCarousel: React.FC<VerticalStoryCarouselProps> = ({
 
         <div
           ref={railRef}
-          className="flex gap-4 overflow-x-auto no-scrollbar scroll-smooth snap-x snap-mandatory pb-1"
+          className="flex gap-3 sm:gap-4 overflow-x-auto no-scrollbar scroll-smooth snap-x snap-mandatory pb-1"
         >
           {VERTICAL_STORIES.map((story) => (
             <button
               key={story.id}
               type="button"
               onClick={() => onSelectCategory(story.category)}
-              className="group/card relative shrink-0 w-[205px] sm:w-[228px] aspect-[3/5] rounded-xl overflow-hidden bg-[#0E1A2B] border border-[#D9CEB8] text-left snap-start hover:border-[#B68D40] transition-colors"
+              className="group/card relative shrink-0 w-[156px] sm:w-[228px] aspect-[3/5] rounded-xl overflow-hidden bg-[#0E1A2B] border border-[#D9CEB8] text-left snap-start hover:border-[#B68D40] transition-colors"
             >
               <img
                 src={story.image}
                 alt={story.alt}
                 referrerPolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover transition-transform duration-500 group-hover/card:scale-105"
               />
               <div
@@ -326,29 +328,29 @@ const DISCOVERY_QUADRANTS: QuadrantGroupConfig[] = [
     id: 'quad-home',
     title: 'New arrivals home & kitchen',
     targetCategory: 'home-kitchen',
-    productIds: ['home-01', 'home-02', 'home-03', 'home-06'],
-    customLabels: ['Porcelain Suite', 'Morning Pour-Over', 'Crystal Carafe', 'Oak Table Lamp'],
+    productIds: ['home-10', 'home-13', 'home-19', 'home-20'],
+    customLabels: ['Belgian Linen Cloth', 'Burgundy Stems', 'Alabaster Sconce', 'Alpaca Throw'],
   },
   {
     id: 'quad-gifting',
-    title: 'Curated gifting & icons',
-    targetCategory: 'fashion',
-    productIds: ['fash-04', 'beau-01', 'snk-02', 'fash-02'],
-    customLabels: ['Dress Watch', 'Amber Parfum', 'Pistachio Bark', 'Leather Tote'],
+    title: 'Curated gifting & apothecary',
+    targetCategory: 'beauty',
+    productIds: ['beau-04', 'beau-08', 'fash-17', 'beau-14'],
+    customLabels: ['Oud Solstice', 'Hinoki Hand Wash', 'Browline Frames', 'Fig Candle'],
   },
   {
     id: 'quad-tech',
-    title: 'Save on studio & optics',
+    title: 'Studio hardware & optics',
     targetCategory: 'tech',
-    productIds: ['tech-01', 'tech-02', 'tech-03', 'tech-06'],
-    customLabels: ['Acoustic Headphones', '75% Keyboard', '28mm Rangefinder', 'Leather Sleeve'],
+    productIds: ['tech-09', 'tech-16', 'tech-20', 'tech-18'],
+    customLabels: ['35mm f/1.4 Prime', 'Walnut Turntable', 'Thunderbolt 4 Hub', 'Carbon Tripod'],
   },
   {
     id: 'quad-pantry',
-    title: 'Discover pantry & orchards',
+    title: 'Estate cheese, tea & pantry',
     targetCategory: 'groceries',
-    productIds: ['groc-01', 'db-01', 'vf-02', 'db-02'],
-    customLabels: ['Estate Pantry Trio', 'Sourdough & Brie', 'Mission Figs', 'Normandy Butter'],
+    productIds: ['groc-11', 'db-07', 'groc-12', 'db-08'],
+    customLabels: ['Darjeeling Flush', '24M Parmigiano', 'Spanish Pimentón', 'Alpine Comté'],
   },
 ];
 
@@ -360,9 +362,9 @@ export const QuadrantShowcaseRow: React.FC<QuadrantShowcaseRowProps> = ({
   return (
     <section
       aria-label="Department quick quadrants"
-      className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 pb-12"
+      className="max-w-[1380px] mx-auto px-3 sm:px-6 lg:px-8 pb-8 sm:pb-12"
     >
-      <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">
+      <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-5">
         {DISCOVERY_QUADRANTS.map((group) => (
           <QuadrantCard
             key={group.id}
@@ -381,41 +383,41 @@ export const QuadrantShowcaseRow: React.FC<QuadrantShowcaseRowProps> = ({
 const SEASONAL_FRAMED_QUADRANTS: QuadrantGroupConfig[] = [
   {
     id: 'seasonal-crimson',
-    title: 'Cellar confections & fruits',
+    title: 'Cellar confections & orchards',
     targetCategory: 'snacks-food',
-    productIds: ['snk-01', 'snk-02', 'vf-02', 'vf-03'],
+    productIds: ['snk-09', 'snk-13', 'vf-06', 'vf-18'],
     frameBgClass: 'bg-[#6B1D2C]',
     headerTextClass: 'text-white',
   },
   {
     id: 'seasonal-forest',
-    title: 'Morning bakery & orchards',
+    title: 'Morning bakery & market',
     targetCategory: 'dairy-bakery',
-    productIds: ['db-01', 'db-02', 'vf-01', 'vf-05'],
+    productIds: ['db-11', 'db-20', 'vf-09', 'vf-15'],
     frameBgClass: 'bg-[#133A2A]',
     headerTextClass: 'text-white',
   },
   {
     id: 'seasonal-navy',
-    title: 'Royal tailoring & watches',
+    title: 'Tailoring & everyday leather',
     targetCategory: 'fashion',
-    productIds: ['fash-01', 'fash-03', 'fash-04', 'fash-06'],
+    productIds: ['fash-12', 'fash-16', 'fash-18', 'fash-21'],
     frameBgClass: 'bg-[#0E1A2B]',
     headerTextClass: 'text-white',
   },
   {
     id: 'seasonal-bronze',
-    title: 'Dining crystal & coffee',
+    title: 'Dining hearth & stoneware',
     targetCategory: 'home-kitchen',
-    productIds: ['home-01', 'home-02', 'home-03', 'home-04'],
+    productIds: ['home-07', 'home-08', 'home-09', 'home-15'],
     frameBgClass: 'bg-[#6B4A1B]',
     headerTextClass: 'text-white',
   },
   {
     id: 'seasonal-plum',
-    title: 'Apothecary & espresso',
+    title: 'Apothecary & rare spices',
     targetCategory: 'beauty',
-    productIds: ['beau-01', 'beau-02', 'groc-01', 'groc-03'],
+    productIds: ['beau-09', 'beau-21', 'groc-08', 'groc-14'],
     frameBgClass: 'bg-[#3C1C33]',
     headerTextClass: 'text-white',
   },
@@ -436,10 +438,10 @@ export const SeasonalFramedQuadrantCarousel: React.FC<QuadrantShowcaseRowProps> 
   return (
     <section
       aria-label="Seasonal framed showcases"
-      className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 pb-12"
+      className="max-w-[1380px] mx-auto px-3 sm:px-6 lg:px-8 pb-8 sm:pb-12"
     >
       <div className="flex items-end justify-between gap-4 mb-4">
-        <div>
+        <div className="min-w-0">
           <p className="text-xs font-semibold tracking-wider text-[#7A5A1E]">
             Seasonal Editions
           </p>
@@ -470,12 +472,12 @@ export const SeasonalFramedQuadrantCarousel: React.FC<QuadrantShowcaseRowProps> 
 
       <div
         ref={railRef}
-        className="flex gap-5 overflow-x-auto no-scrollbar scroll-smooth snap-x snap-mandatory pb-1"
+        className="flex gap-4 sm:gap-5 overflow-x-auto no-scrollbar scroll-smooth snap-x snap-mandatory pb-1"
       >
         {SEASONAL_FRAMED_QUADRANTS.map((group) => (
           <div
             key={group.id}
-            className="shrink-0 w-[290px] sm:w-[325px] snap-start"
+            className="shrink-0 w-[260px] sm:w-[325px] snap-start"
           >
             <QuadrantCard
               group={group}
@@ -496,7 +498,7 @@ const DARK_FRAMED_QUADRANTS: QuadrantGroupConfig[] = [
     id: 'finds-pantry',
     title: 'Pantry & orchard staples',
     targetCategory: 'groceries',
-    productIds: ['groc-01', 'groc-02', 'groc-03', 'groc-05'],
+    productIds: ['groc-04', 'groc-09', 'groc-10', 'groc-15'],
     frameBgClass: 'bg-[#102920]',
     headerTextClass: 'text-white',
   },
@@ -504,7 +506,7 @@ const DARK_FRAMED_QUADRANTS: QuadrantGroupConfig[] = [
     id: 'finds-dairy',
     title: 'Bakery & fromagerie',
     targetCategory: 'dairy-bakery',
-    productIds: ['db-03', 'db-04', 'db-05', 'db-06'],
+    productIds: ['db-05', 'db-09', 'db-13', 'db-14'],
     frameBgClass: 'bg-[#122D25]',
     headerTextClass: 'text-white',
   },
@@ -512,15 +514,15 @@ const DARK_FRAMED_QUADRANTS: QuadrantGroupConfig[] = [
     id: 'finds-fashion',
     title: 'Wardrobe signatures',
     targetCategory: 'fashion',
-    productIds: ['fash-02', 'fash-05', 'fash-06', 'fash-07'],
+    productIds: ['fash-05', 'fash-07', 'fash-11', 'fash-14'],
     frameBgClass: 'bg-[#0E1A2B]',
     headerTextClass: 'text-white',
   },
   {
     id: 'finds-tech',
-    title: 'Desk & imaging picks',
+    title: 'Desk & acoustic picks',
     targetCategory: 'tech',
-    productIds: ['tech-01', 'tech-02', 'tech-03', 'tech-08'],
+    productIds: ['tech-04', 'tech-07', 'tech-08', 'tech-21'],
     frameBgClass: 'bg-[#13293D]',
     headerTextClass: 'text-white',
   },
@@ -565,29 +567,29 @@ const PRICE_TIER_QUADRANTS: QuadrantGroupConfig[] = [
     id: 'tier-under-25',
     title: 'Under $25 essentials',
     targetCategory: 'snacks-food',
-    productIds: ['db-02', 'snk-02', 'vf-02', 'snk-04'],
-    customLabels: ['Under $20 · Butter', 'Under $25 · Chocolate', 'Under $20 · Figs', 'Under $15 · Crisps'],
+    productIds: ['snk-06', 'snk-16', 'vf-04', 'groc-20'],
+    customLabels: ['Under $20 · Olives', 'Under $20 · Pecans', 'Under $20 · Artichokes', 'Under $15 · Lentils'],
   },
   {
     id: 'tier-under-100',
     title: 'Pantry & beauty under $100',
     targetCategory: 'beauty',
-    productIds: ['groc-01', 'beau-02', 'snk-01', 'home-03'],
-    customLabels: ['Pantry Trio · $84', 'Botanical Serum · $78', 'Cellar Hamper · $74', 'Crystal Carafe · $98'],
+    productIds: ['groc-06', 'beau-06', 'snk-18', 'home-21'],
+    customLabels: ['Modena Balsamic · $68', 'Jade Roller · $58', 'Matcha Truffles · $29', 'Coffee Scale · $89'],
   },
   {
     id: 'tier-under-350',
     title: 'Signature picks under $350',
     targetCategory: 'home-kitchen',
-    productIds: ['fash-02', 'tech-02', 'home-06', 'beau-01'],
-    customLabels: ['Leather Tote · $295', '75% Keyboard · $189', 'Oak Lamp · $210', 'Amber Ritual · $185'],
+    productIds: ['fash-10', 'tech-15', 'home-12', 'beau-19'],
+    customLabels: ['Chelsea Boot · $320', '2TB Shuttle SSD · $210', 'Walnut Board · $145', 'Saffron Extrait · $160'],
   },
   {
     id: 'tier-reserve',
     title: 'Royal Reserve editions',
     targetCategory: 'fashion',
-    productIds: ['fash-04', 'tech-03', 'fash-01', 'home-01'],
-    customLabels: ['Dress Watch · $790', '28mm Camera · $1,180', 'Naval Blazer · $580', 'Dining Suite · $340'],
+    productIds: ['fash-20', 'tech-05', 'fash-01', 'home-14'],
+    customLabels: ['Camel Jacket · $620', 'Desktop DAC · $295', 'Naval Blazer · $580', 'Burr Grinder · $280'],
   },
 ];
 
@@ -626,14 +628,14 @@ export const PriceTierQuadrantRow: React.FC<QuadrantShowcaseRowProps> = ({
 
 /* 7. Circular Department Medallions */
 const MEDALLION_IMAGES: Record<ProductCategoryId, string> = {
-  groceries: '/src/assets/images/product_groceries_pantry_1796785324213.jpg',
-  'dairy-bakery': '/src/assets/images/product_dairy_cheese_butter_1796787550233.jpg',
-  'snacks-food': '/src/assets/images/product_snacks_chocolate_nuts_1796787550746.jpg',
-  'vegetables-fruits': '/src/assets/images/product_produce_citrus_figs_1796787550709.jpg',
-  fashion: '/src/assets/images/product_fashion_watch_coat_1796787551112.jpg',
-  tech: '/src/assets/images/product_tech_keyboard_camera_1796787549778.jpg',
-  'home-kitchen': '/src/assets/images/product_home_crystal_lamp_1796787552157.jpg',
-  beauty: '/src/assets/images/product_beauty_serum_1796785324992.jpg',
+  groceries: '/src/assets/images/editorial/alt_groc_pantry_closeup.jpg',
+  'dairy-bakery': '/src/assets/images/editorial/alt_db_butter_paddle.jpg',
+  'snacks-food': '/src/assets/images/editorial/alt_snk_brass_trio.jpg',
+  'vegetables-fruits': '/src/assets/images/editorial/alt_vf_fig_cross.jpg',
+  fashion: '/src/assets/images/editorial/alt_fash_watch_dial.jpg',
+  tech: '/src/assets/images/editorial/alt_tech_keycaps.jpg',
+  'home-kitchen': '/src/assets/images/editorial/alt_home_cocotte_board.jpg',
+  beauty: '/src/assets/images/editorial/alt_beau_marble_vanity.jpg',
 };
 
 interface DepartmentMedallionsProps {
@@ -646,9 +648,9 @@ export const DepartmentMedallions: React.FC<DepartmentMedallionsProps> = ({
   return (
     <section
       aria-label="Browse departments visually"
-      className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 pb-12"
+      className="max-w-[1380px] mx-auto px-3 sm:px-6 lg:px-8 pb-8 sm:pb-12"
     >
-      <div className="flex items-end justify-between mb-5">
+      <div className="flex items-end justify-between mb-4 sm:mb-5">
         <div>
           <p className="text-xs font-semibold tracking-wider text-[#7A5A1E]">
             Eight Royal Departments
@@ -659,7 +661,7 @@ export const DepartmentMedallions: React.FC<DepartmentMedallionsProps> = ({
         </div>
       </div>
 
-      <div className="grid grid-cols-4 sm:grid-cols-4 lg:grid-cols-8 gap-4 sm:gap-5">
+      <div className="grid grid-cols-4 lg:grid-cols-8 gap-2 sm:gap-5">
         {PRODUCT_CATEGORIES.map((catId) => {
           const meta = CATEGORIES.find((c) => c.id === catId)!;
           return (
@@ -667,17 +669,19 @@ export const DepartmentMedallions: React.FC<DepartmentMedallionsProps> = ({
               key={catId}
               type="button"
               onClick={() => onSelectCategory(catId)}
-              className="group flex flex-col items-center text-center gap-2.5 focus-visible:outline-2 focus-visible:outline-[#0E1A2B] rounded-xl p-1"
+              className="group min-w-0 flex flex-col items-center text-center gap-1.5 sm:gap-2.5 focus-visible:outline-2 focus-visible:outline-[#0E1A2B] rounded-xl p-0.5 sm:p-1"
             >
-              <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full p-1 border border-[#D9CEB8] group-hover:border-[#B68D40] transition-colors bg-white shadow-xs">
+              <div className="w-14 h-14 sm:w-20 sm:h-20 lg:w-24 lg:h-24 rounded-full p-0.5 sm:p-1 border border-[#D9CEB8] group-hover:border-[#B68D40] transition-colors bg-white shadow-xs shrink-0">
                 <img
                   src={MEDALLION_IMAGES[catId]}
                   alt={meta.label}
                   referrerPolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover rounded-full transition-transform duration-300 group-hover:scale-105"
                 />
               </div>
-              <span className="text-xs sm:text-[13px] font-medium text-[#0E1A2B] group-hover:text-[#7A5A1E] transition-colors leading-tight">
+              <span className="text-[11px] sm:text-[13px] font-medium text-[#0E1A2B] group-hover:text-[#7A5A1E] transition-colors leading-tight line-clamp-2 w-full">
                 {meta.label}
               </span>
             </button>
@@ -712,16 +716,18 @@ export const DepartmentSplitShowcase: React.FC<DepartmentSplitShowcaseProps> = (
 }) => {
   const showcaseItems = products
     .filter((p) => p.category === categoryId)
-    .slice(0, 6);
+    .slice(6, 12);
 
   return (
-    <section className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+    <section className="max-w-[1380px] mx-auto px-3 sm:px-6 lg:px-8 pb-8 sm:pb-12">
       <div className="bg-white border border-[#E5DEC9] rounded-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
-        <div className="lg:col-span-4 relative min-h-[280px] bg-[#0E1A2B]">
+        <div className="lg:col-span-4 relative min-h-[240px] sm:min-h-[280px] bg-[#0E1A2B] min-w-0">
           <img
             src={image}
             alt={alt}
             referrerPolicy="no-referrer"
+            loading="lazy"
+            decoding="async"
             className="w-full h-full object-cover lg:absolute lg:inset-0"
           />
           <div
@@ -802,57 +808,57 @@ const STYLE_COLLAGES: {
 }[] = [
   {
     id: 'collage-pantry',
-    title: 'The Morning Estate',
+    title: 'Spices, Tea & Pantry Craft',
     startingPrice: 'Starting from $14',
     category: 'groceries',
-    mainImage: '/src/assets/images/product_groceries_pasta_rice_1796789173581.jpg',
-    topImage: '/src/assets/images/items/groc_olive_oil.jpg',
-    bottomImage: '/src/assets/images/items/groc_matcha_bowl.jpg',
+    mainImage: '/src/assets/images/studio_grocery_spices_tea_1796791999590.jpg',
+    topImage: '/src/assets/images/items/groc_tea_paprika_pair.jpg',
+    bottomImage: '/src/assets/images/items/groc_salt_scoop_macro.jpg',
   },
   {
     id: 'collage-wardrobe',
-    title: 'Sovereign Wardrobe',
+    title: 'Atelier Eyewear & Leather',
     startingPrice: 'Starting from $95',
     category: 'fashion',
-    mainImage: '/src/assets/images/product_fashion_knit_boots_1796789174495.jpg',
-    topImage: '/src/assets/images/items/fash_champagne_watch.jpg',
-    bottomImage: '/src/assets/images/items/fash_suede_chelsea_boots.jpg',
+    mainImage: '/src/assets/images/studio_fashion_eyewear_accessories_1796792000775.jpg',
+    topImage: '/src/assets/images/items/fash_belt_buckle_closeup.jpg',
+    bottomImage: '/src/assets/images/editorial/alt_fash_tote_grain.jpg',
   },
   {
-    id: 'collage-harvest',
-    title: 'Orchard & Cellar Table',
-    startingPrice: 'Starting from $10',
-    category: 'vegetables-fruits',
-    mainImage: '/src/assets/images/product_produce_mushrooms_greens_1796788150203.jpg',
-    topImage: '/src/assets/images/items/vf_mission_figs.jpg',
-    bottomImage: '/src/assets/images/items/snk_pistachio_bark.jpg',
+    id: 'collage-home-hearth',
+    title: 'Belgian Linen & Table Brass',
+    startingPrice: 'Starting from $68',
+    category: 'home-kitchen',
+    mainImage: '/src/assets/images/studio_home_linens_tableware_1796792001855.jpg',
+    topImage: '/src/assets/images/items/home_brass_pepper_mill.jpg',
+    bottomImage: '/src/assets/images/items/home_oil_cruet_brass.jpg',
   },
   {
     id: 'collage-acoustics',
-    title: 'Acoustic Study & Optics',
+    title: 'Workstation Optics & Power',
     startingPrice: 'Starting from $78',
     category: 'tech',
-    mainImage: '/src/assets/images/product_tech_turntable_speaker_1796788150252.jpg',
-    topImage: '/src/assets/images/items/tech_mech_keyboard.jpg',
-    bottomImage: '/src/assets/images/items/tech_anc_earbuds.jpg',
+    mainImage: '/src/assets/images/studio_tech_desk_rig_1796792001681.jpg',
+    topImage: '/src/assets/images/editorial/alt_tech_desk_angle.jpg',
+    bottomImage: '/src/assets/images/items/tech_brass_weight.jpg',
   },
   {
     id: 'collage-apothecary',
-    title: 'Botanical Rituals',
+    title: 'Nordic Bath & Rituals',
     startingPrice: 'Starting from $32',
     category: 'beauty',
-    mainImage: '/src/assets/images/product_beauty_candle_comb_1796789174468.jpg',
-    topImage: '/src/assets/images/items/beau_aurelia_parfum.jpg',
-    bottomImage: '/src/assets/images/items/beau_jade_roller.jpg',
+    mainImage: '/src/assets/images/studio_beauty_apothecary_spa_1796792002108.jpg',
+    topImage: '/src/assets/images/items/beau_dry_brush.jpg',
+    bottomImage: '/src/assets/images/items/beau_waffle_towel.jpg',
   },
   {
     id: 'collage-fromagerie',
-    title: 'Boulangerie & Cheese Room',
+    title: 'Fromagerie & Pasture Dairy',
     startingPrice: 'Starting from $9',
     category: 'dairy-bakery',
-    mainImage: '/src/assets/images/product_bakery_brioche_yogurt_1796788149392.jpg',
-    topImage: '/src/assets/images/items/db_brie_wedge.jpg',
-    bottomImage: '/src/assets/images/items/snk_matcha_truffles.jpg',
+    mainImage: '/src/assets/images/studio_dairy_aged_cheese_1796792000841.jpg',
+    topImage: '/src/assets/images/editorial/alt_db_cheese_slate.jpg',
+    bottomImage: '/src/assets/images/items/db_cheese_cleaver_detail.jpg',
   },
 ];
 
@@ -862,7 +868,7 @@ export const StyleCollageAlbums: React.FC<StyleCollageAlbumsProps> = ({
   return (
     <section
       aria-label="Shop by curated aesthetic"
-      className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 pb-20"
+      className="max-w-[1380px] mx-auto px-3 sm:px-6 lg:px-8 pb-14 sm:pb-20"
     >
       <div className="flex items-end justify-between mb-6">
         <div>
@@ -875,18 +881,20 @@ export const StyleCollageAlbums: React.FC<StyleCollageAlbumsProps> = ({
         </div>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-8">
         {STYLE_COLLAGES.map((collage) => (
           <div
             key={collage.id}
-            className="bg-white border border-[#E5DEC9] rounded-xl p-4 flex flex-col justify-between gap-4 hover:border-[#B68D40] transition-colors"
+            className="bg-white border border-[#E5DEC9] rounded-xl p-4 flex flex-col justify-between gap-4 hover:border-[#B68D40] transition-colors min-w-0"
           >
-            <div className="grid grid-cols-3 gap-2 h-52">
+            <div className="grid grid-cols-3 gap-2 h-44 sm:h-52">
               <div className="col-span-2 rounded-lg overflow-hidden bg-[#EFECE6]">
                 <img
                   src={collage.mainImage}
                   alt={collage.title}
                   referrerPolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -896,6 +904,8 @@ export const StyleCollageAlbums: React.FC<StyleCollageAlbumsProps> = ({
                     src={collage.topImage}
                     alt={`${collage.title} detail`}
                     referrerPolicy="no-referrer"
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -904,6 +914,8 @@ export const StyleCollageAlbums: React.FC<StyleCollageAlbumsProps> = ({
                     src={collage.bottomImage}
                     alt={`${collage.title} detail`}
                     referrerPolicy="no-referrer"
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover"
                   />
                 </div>

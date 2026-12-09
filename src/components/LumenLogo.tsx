@@ -14,10 +14,10 @@ export const LumenLogo: React.FC<LumenLogoProps> = ({
   const innerFill = variant === 'light' ? '#FAF8F4' : '#0E1A2B';
 
   return (
-    <span className="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0 select-none">
+    <span className="inline-flex items-center gap-2 sm:gap-2.5 whitespace-nowrap shrink-0 select-none">
       <svg
         viewBox="0 0 36 36"
-        className={size === 'lg' ? 'w-8 h-8 shrink-0' : 'w-7 h-7 shrink-0'}
+        className={size === 'lg' ? 'w-8 h-8 shrink-0' : 'w-6 h-6 sm:w-7 sm:h-7 shrink-0'}
         aria-hidden="true"
       >
         {/* Royal Octagonal Crest Frame */}
@@ -43,7 +43,7 @@ export const LumenLogo: React.FC<LumenLogoProps> = ({
       </svg>
       <span
         className={`font-display font-semibold tracking-[0.06em] uppercase ${
-          size === 'lg' ? 'text-2xl' : 'text-[1.4rem]'
+          size === 'lg' ? 'text-2xl' : 'text-lg sm:text-[1.4rem]'
         } ${textColor}`}
       >
         Lumen

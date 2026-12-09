@@ -116,6 +116,17 @@ export default function App() {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
 
+  // Handle browser/phone Back button cleanly: send user to Home Page when leaving product/policy view
+  useEffect(() => {
+    const onPopState = () => {
+      setSearchQuery('');
+      setView({ type: 'category', category: 'trending' });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
+
   const activeCategory: CategoryId =
     view.type === 'category' ? view.category : view.returnCategory;
 
@@ -136,6 +147,11 @@ export default function App() {
       view.type === 'category'
         ? view.category
         : product?.category ?? 'trending';
+    try {
+      window.history.pushState({ lumenView: 'product', productId }, '');
+    } catch {
+      // Ignore history push errors in restricted frames
+    }
     setView({ type: 'product', productId, returnCategory: returnCat });
     scrollTop();
   };
@@ -220,30 +236,32 @@ export default function App() {
       : undefined;
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FAF8F4] text-[#0E1A2B]">
-      <Header
-        activeCategory={activeCategory}
-        searchQuery={searchQuery}
-        cartCount={cartCount}
-        allProducts={PRODUCTS}
-        onSelectCategory={handleSelectCategory}
-        onSearchChange={(q) => {
-          setSearchQuery(q);
-          if (view.type !== 'category') {
-            setView({ type: 'category', category: 'trending' });
-          }
-        }}
-        onSelectProduct={handleSelectProduct}
-        onOpenMenu={() => setIsMenuOpen(true)}
-        onOpenSignIn={() => setIsSignInOpen(true)}
-        onOpenCart={() => setIsCartOpen(true)}
-        onGoHome={() => {
-          setSearchQuery('');
-          handleSelectCategory('trending');
-        }}
-      />
+    <div className="min-h-screen w-full max-w-full overflow-x-clip flex flex-col bg-[#FAF8F4] text-[#0E1A2B]">
+      {view.type !== 'product' && (
+        <Header
+          activeCategory={activeCategory}
+          searchQuery={searchQuery}
+          cartCount={cartCount}
+          allProducts={PRODUCTS}
+          onSelectCategory={handleSelectCategory}
+          onSearchChange={(q) => {
+            setSearchQuery(q);
+            if (view.type !== 'category') {
+              setView({ type: 'category', category: 'trending' });
+            }
+          }}
+          onSelectProduct={handleSelectProduct}
+          onOpenMenu={() => setIsMenuOpen(true)}
+          onOpenSignIn={() => setIsSignInOpen(true)}
+          onOpenCart={() => setIsCartOpen(true)}
+          onGoHome={() => {
+            setSearchQuery('');
+            handleSelectCategory('trending');
+          }}
+        />
+      )}
 
-      <main className="flex-1">
+      <main className="flex-1 min-w-0">
         {view.type === 'category' && view.category === 'trending' && (
           <>
             {searchQuery.trim().length === 0 && (
@@ -328,9 +346,12 @@ export default function App() {
           <ProductDetailPage
             key={activeProduct.id}
             product={activeProduct}
+            cartCount={cartCount}
             extraReviews={sessionReviews[activeProduct.id] ?? []}
-            onBack={() => handleSelectCategory(view.returnCategory)}
-            onNavigateCategory={handleSelectCategory}
+            onBack={() => {
+              setSearchQuery('');
+              handleSelectCategory('trending');
+            }}
             onAddToCart={handleAddToCart}
             onOpenCart={() => setIsCartOpen(true)}
             onAddReview={handleAddReview}
@@ -382,7 +403,7 @@ export default function App() {
         <div
           role="status"
           aria-live="polite"
-          className="fixed bottom-5 right-5 z-40 bg-[#0E1A2B] text-[#FAF8F4] px-4 py-3 rounded-xl shadow-xl border border-[#D4B06A]/60 flex items-center gap-3 text-sm"
+          className="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-5 sm:bottom-5 z-40 bg-[#0E1A2B] text-[#FAF8F4] px-4 py-3 rounded-xl shadow-xl border border-[#D4B06A]/60 flex items-center justify-between sm:justify-start gap-3 text-sm"
         >
           <Check className="w-4 h-4 text-[#D4B06A] shrink-0" strokeWidth={2.2} />
           <span className="truncate max-w-[200px] sm:max-w-xs">

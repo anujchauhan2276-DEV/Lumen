@@ -85,6 +85,7 @@ export interface Product {
   trending: boolean;
   note?: string;
   image?: string;
+  gallery?: string[];
   artworkId?: ArtworkVariant;
   accentTone?: string;
   shortDescription: string;

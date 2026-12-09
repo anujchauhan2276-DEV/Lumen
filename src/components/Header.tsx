@@ -64,14 +64,14 @@ export const Header: React.FC<HeaderProps> = ({
   return (
     <header className="relative z-40 bg-[#FAF8F4] border-b border-[#E5DEC9]">
       {/* Primary Single-Row Royal Header */}
-      <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4 sm:gap-8">
+      <div className="max-w-[1380px] mx-auto px-3 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-2 sm:gap-8 min-w-0">
         {/* Left: Menu Button + Royal Lumen Logo */}
-        <div className="flex items-center gap-3 shrink-0">
+        <div className="flex items-center gap-1.5 sm:gap-3 shrink-0 min-w-0">
           <button
             type="button"
             onClick={onOpenMenu}
             aria-label="Open navigation menu"
-            className="w-10 h-10 -ml-2 inline-flex items-center justify-center rounded-lg text-[#0E1A2B] hover:bg-[#EFE9DC] transition-colors focus-visible:outline-2 focus-visible:outline-[#0E1A2B]"
+            className="w-9 h-9 sm:w-10 sm:h-10 -ml-1 sm:-ml-2 inline-flex items-center justify-center rounded-lg text-[#0E1A2B] hover:bg-[#EFE9DC] transition-colors focus-visible:outline-2 focus-visible:outline-[#0E1A2B]"
           >
             <Menu className="w-5 h-5" strokeWidth={1.8} />
           </button>
@@ -159,13 +159,13 @@ export const Header: React.FC<HeaderProps> = ({
         </div>
 
         {/* Right: Sign Up / Sign In & Cart */}
-        <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+        <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
           <button
             type="button"
             onClick={onOpenSignIn}
-            className="h-10 px-3 sm:px-4 inline-flex items-center gap-2 rounded-lg border border-[#E5DEC9] bg-white text-sm font-medium text-[#0E1A2B] hover:border-[#B68D40] hover:bg-[#FAF8F4] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-[#0E1A2B]"
+            className="h-9 sm:h-10 px-2.5 sm:px-4 inline-flex items-center gap-1.5 sm:gap-2 rounded-lg border border-[#E5DEC9] bg-white text-xs sm:text-sm font-medium text-[#0E1A2B] hover:border-[#B68D40] hover:bg-[#FAF8F4] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-[#0E1A2B]"
           >
-            <User className="w-4 h-4 text-[#7A5A1E]" strokeWidth={1.8} />
+            <User className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#7A5A1E]" strokeWidth={1.8} />
             <span className="hidden md:inline">Sign In / Sign Up</span>
             <span className="md:hidden">Sign In</span>
           </button>
@@ -174,11 +174,11 @@ export const Header: React.FC<HeaderProps> = ({
             type="button"
             onClick={onOpenCart}
             aria-label={`Shopping cart with ${cartCount} items`}
-            className="h-10 px-3.5 sm:px-4 inline-flex items-center gap-2 rounded-lg bg-[#0E1A2B] text-[#FAF8F4] text-sm font-medium hover:bg-[#192D4A] border border-[#0E1A2B] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-[#B68D40]"
+            className="h-9 sm:h-10 px-2.5 sm:px-4 inline-flex items-center gap-1.5 sm:gap-2 rounded-lg bg-[#0E1A2B] text-[#FAF8F4] text-xs sm:text-sm font-medium hover:bg-[#192D4A] border border-[#0E1A2B] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-[#B68D40]"
           >
-            <ShoppingBag className="w-4 h-4 text-[#D4B06A]" strokeWidth={1.8} />
-            <span>Cart</span>
-            <span className="tabular-nums text-xs font-semibold px-1.5 py-0.5 rounded bg-[#B68D40]/25 text-[#F6EBD4]">
+            <ShoppingBag className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#D4B06A]" strokeWidth={1.8} />
+            <span className="hidden xs:inline sm:inline">Cart</span>
+            <span className="tabular-nums text-[11px] sm:text-xs font-semibold px-1.5 py-0.5 rounded bg-[#B68D40]/25 text-[#F6EBD4]">
               {cartCount}
             </span>
           </button>
@@ -186,7 +186,7 @@ export const Header: React.FC<HeaderProps> = ({
       </div>
 
       {/* Mobile Search Row */}
-      <div className="sm:hidden px-4 pb-3">
+      <div className="sm:hidden px-3 pb-2.5">
         <div className="relative flex items-center">
           <Search
             className="w-4 h-4 text-[#7A5A1E] absolute left-3 pointer-events-none"
@@ -198,7 +198,7 @@ export const Header: React.FC<HeaderProps> = ({
             onChange={(e) => onSearchChange(e.target.value)}
             placeholder="Search Lumen..."
             aria-label="Search Lumen products"
-            className="w-full h-10 pl-9 pr-8 rounded-lg bg-[#F2EDE2] border border-[#E5DEC9] text-sm text-[#0E1A2B] placeholder:text-[#6B6458] focus:bg-white focus:border-[#B68D40] focus:outline-none"
+            className="w-full h-9 pl-9 pr-8 rounded-lg bg-[#F2EDE2] border border-[#E5DEC9] text-sm text-[#0E1A2B] placeholder:text-[#6B6458] focus:bg-white focus:border-[#B68D40] focus:outline-none"
           />
           {searchQuery && (
             <button
@@ -218,7 +218,7 @@ export const Header: React.FC<HeaderProps> = ({
         aria-label="Product categories"
         className="border-t border-[#EAE3D2] bg-[#0E1A2B] text-[#FAF8F4]"
       >
-        <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-1 sm:gap-2 overflow-x-auto no-scrollbar">
+        <div className="max-w-[1380px] mx-auto px-3 sm:px-6 lg:px-8 flex items-center gap-0.5 sm:gap-2 overflow-x-auto no-scrollbar">
           {CATEGORIES.map((category) => {
             const isActive = activeCategory === category.id;
             return (
@@ -226,7 +226,7 @@ export const Header: React.FC<HeaderProps> = ({
                 key={category.id}
                 type="button"
                 onClick={() => onSelectCategory(category.id)}
-                className={`relative py-3 px-3 sm:px-3.5 text-[13px] font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[#D4B06A] ${
+                className={`relative py-2.5 sm:py-3 px-2.5 sm:px-3.5 text-xs sm:text-[13px] font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-[#D4B06A] ${
                   isActive
                     ? 'text-[#F5E7C8]'
                     : 'text-[#C8C3B8] hover:text-white'
