@@ -95,16 +95,49 @@ export const PolicyPage: React.FC<PolicyPageProps> = ({
           </p>
 
           <div className="mt-8 pt-8 border-t border-[#E5DEC9] space-y-8">
-            {doc.sections.map((section) => (
-              <div key={section.heading} className="max-w-3xl">
-                <h2 className="font-sans text-base font-semibold text-[#0E1A2B]">
-                  {section.heading}
-                </h2>
-                <p className="mt-2 text-sm sm:text-base text-[#3A352E] leading-relaxed">
-                  {section.body}
-                </p>
+            {slug === 'about' && (
+              <div className="bg-[#FAF8F4] border border-[#E5DEC9] rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center gap-6 shadow-sm">
+                <div className="relative shrink-0 w-36 h-48 sm:w-44 sm:h-56 rounded-xl overflow-hidden border-2 border-[#D4B06A]/60 shadow-md bg-stone-100">
+                  <img
+                    src="/assets/images/anuj_chauhan.jpeg"
+                    alt="Anuj Chauhan"
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover object-center"
+                  />
+                  <div className="absolute inset-0 ring-1 ring-inset ring-black/10 rounded-xl" />
+                </div>
+                <div className="space-y-3 text-center sm:text-left">
+                  <span className="inline-block px-3 py-1 rounded-full bg-[#0E1A2B] text-[#D4B06A] text-xs font-semibold tracking-wider uppercase">
+                    Software Architect & Creator
+                  </span>
+                  <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#0E1A2B]">
+                    Anuj Chauhan
+                  </h2>
+                  <p className="text-sm sm:text-base text-[#3A352E] leading-relaxed max-w-xl">
+                    This is anuj chauhan... a young 19 year old boy passionate about softwares. anuj builds web apps, mobile apps & even desktop apps.
+                  </p>
+                  <div className="pt-1 flex flex-wrap justify-center sm:justify-start gap-2">
+                    <span className="px-2.5 py-1 rounded-md bg-white border border-[#E5DEC9] text-xs font-medium text-[#5A554C]">Web Apps</span>
+                    <span className="px-2.5 py-1 rounded-md bg-white border border-[#E5DEC9] text-xs font-medium text-[#5A554C]">Mobile Apps</span>
+                    <span className="px-2.5 py-1 rounded-md bg-white border border-[#E5DEC9] text-xs font-medium text-[#5A554C]">Desktop Apps</span>
+                  </div>
+                </div>
               </div>
-            ))}
+            )}
+
+            {doc.sections.map((section) => {
+              if (slug === 'about' && section.heading.includes('Meet the Creator')) return null;
+              return (
+                <div key={section.heading} className="max-w-3xl">
+                  <h2 className="font-sans text-base font-semibold text-[#0E1A2B]">
+                    {section.heading}
+                  </h2>
+                  <p className="mt-2 text-sm sm:text-base text-[#3A352E] leading-relaxed">
+                    {section.body}
+                  </p>
+                </div>
+              );
+            })}
           </div>
 
           {doc.faqs && doc.faqs.length > 0 && (

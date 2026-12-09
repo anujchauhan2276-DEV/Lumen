@@ -28,6 +28,10 @@ export const POLICY_DOCUMENTS: Record<PolicySlug, PolicyDocument> = {
     updatedAt: 'Updated December 2026',
     sections: [
       {
+        heading: 'Meet the Creator · Anuj Chauhan',
+        body: 'This is anuj chauhan... a young 19 year old boy passionate about softwares. anuj builds web apps, mobile apps & even desktop apps.',
+      },
+      {
         heading: 'Our Philosophy',
         body: 'Modern retail often mistakes volume for choice. Lumen curates a disciplined selection across Groceries, Fashion, Tech, Home & Kitchen, and Beauty—prioritizing transparent materials, repairable construction, and honest unit pricing.',
       },

@@ -721,28 +721,28 @@ export const DepartmentSplitShowcase: React.FC<DepartmentSplitShowcaseProps> = (
   return (
     <section className="max-w-[1380px] mx-auto px-3 sm:px-6 lg:px-8 pb-8 sm:pb-12">
       <div className="bg-white border border-[#E5DEC9] rounded-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
-        <div className="lg:col-span-4 relative min-h-[240px] sm:min-h-[280px] bg-[#0E1A2B] min-w-0">
+        <div className="lg:col-span-4 relative h-[260px] sm:h-[300px] lg:h-auto bg-[#0E1A2B] min-w-0 flex flex-col justify-between">
           <img
             src={image}
             alt={alt}
             referrerPolicy="no-referrer"
             loading="lazy"
             decoding="async"
-            className="w-full h-full object-cover lg:absolute lg:inset-0"
+            className="absolute inset-0 w-full h-full object-cover"
           />
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-t from-[#08101C]/90 via-[#08101C]/45 to-black/15"
+            className="absolute inset-0 bg-gradient-to-t from-[#08101C]/95 via-[#08101C]/50 to-black/20"
           />
-          <div className="relative z-10 h-full p-7 flex flex-col justify-between">
+          <div className="relative z-10 h-full p-5 sm:p-7 flex flex-col justify-between">
             <div>
-              <p className="text-xs font-semibold tracking-wider text-[#E8C988]">
+              <p className="text-[11px] sm:text-xs font-semibold tracking-wider text-[#E8C988]">
                 Department Spotlight
               </p>
-              <h3 className="font-display text-2xl sm:text-3xl font-semibold text-white mt-1.5 text-balance">
+              <h3 className="font-display text-xl sm:text-2xl lg:text-3xl font-semibold text-white mt-1 text-balance leading-tight">
                 {title}
               </h3>
-              <p className="mt-2 text-sm text-white/85 leading-relaxed max-w-xs">
+              <p className="mt-1.5 text-xs sm:text-sm text-white/85 leading-relaxed max-w-xs line-clamp-3 sm:line-clamp-none">
                 {subtitle}
               </p>
             </div>
@@ -750,7 +750,7 @@ export const DepartmentSplitShowcase: React.FC<DepartmentSplitShowcaseProps> = (
             <button
               type="button"
               onClick={() => onSelectCategory(categoryId)}
-              className="mt-6 self-start inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#FAF8F4] text-[#0E1A2B] text-xs font-semibold hover:bg-[#D4B06A] transition-colors"
+              className="mt-4 self-start inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-[#FAF8F4] text-[#0E1A2B] text-xs font-semibold hover:bg-[#D4B06A] transition-colors"
             >
               <span>Explore All 21</span>
               <ArrowRight className="w-3.5 h-3.5" strokeWidth={2} />
